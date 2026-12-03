@@ -91,7 +91,7 @@ The diff compares the *formatted string* of each field ([ObservationPointDisplay
 
 ## Testing
 
-The project uses xUnit v3 with Visual Studio test runner. Tests are in [ObservationPointPacker.Tests/](ObservationPointPacker.Tests/).
+The project uses xUnit v3 on Microsoft.Testing.Platform, which is selected in [global.json](global.json). Tests are in [ObservationPointPacker.Tests/](ObservationPointPacker.Tests/).
 
 Key test characteristics:
 - Uses `TestContext.Current.CancellationToken` for all async MessagePack operations
