@@ -5,6 +5,7 @@ on:
     paths:
       - '**.cs'
       - '**.csproj'
+      - 'global.json'
       - '.github/workflows/test.yml'
 
 jobs:
